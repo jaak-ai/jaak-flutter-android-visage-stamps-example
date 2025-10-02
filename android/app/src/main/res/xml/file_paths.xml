@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Directorio de caché para archivos temporales -->
+    <cache-path name="cache" path="." />
+
+    <!-- Directorio de archivos internos de la app -->
+    <files-path name="files" path="." />
+
+    <!-- Directorio externo de la app -->
+    <external-path name="external" path="." />
+
+    <!-- Directorio de caché externo -->
+    <external-cache-path name="external_cache" path="." />
+
+    <!-- Directorio de archivos externos de la app -->
+    <external-files-path name="external_files" path="." />
+</paths>
